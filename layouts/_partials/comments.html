@@ -3,6 +3,8 @@ https://gohugo.io/content-management/comments/ */ -}} {{- /* Comments area end
 */ -}}
 {{- $baseUrl := site.Param "inbloxBaseUrl" }}
 
+{{- if page.Param "comments" }}
+
 <section class="post-comments">
     <h2>Commentaires</h2>
     <section
@@ -97,3 +99,5 @@ https://gohugo.io/content-management/comments/ */ -}} {{- /* Comments area end
         );
     })();
 </script>
+
+{{- end}}
